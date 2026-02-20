@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# macOS junk
+__MACOSX/
+.DS_Store
+*._.DS_Store
+._*
+
+# VS Code — contains machine-specific paths (E:\pylibs)
+.vscode/
+
+# Pyright — contains machine-specific paths
+pyrightconfig.json
+
+# Temp audio files that might get created during testing
+*.wav
+*.mp3
+tmp_*
+
+# Env files if added later
+.env
+*.env
